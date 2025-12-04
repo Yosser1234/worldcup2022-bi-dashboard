@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard World Cup 2022 – Site Professionnel</title>
+
+    <style>
+        /* ----------- GLOBAL ----------- */
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #f5f7fb;
+            color: #333;
+        }
+
+        header {
+            background: #1a73e8;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            font-weight: 500;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ----------- MAIN CONTENT ----------- */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #1a73e8;
+        }
+
+        iframe {
+            width: 100%;
+            height: 700px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        /* ----------- FOOTER ----------- */
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            padding: 20px;
+            background: #1a73e8;
+            color: white;
+        }
+
+        /* ----------- BUTTON ----------- */
+        .btn-refresh {
+            background: #1a73e8;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .btn-refresh:hover {
+            background: #135bbd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Tableau de bord World Cup 2022</h1>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#about">À propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- MAIN SECTION -->
+    <div class="container">
+        <div class="card" id="dashboard">
+            <h2>📊 Tableau de bord Power BI</h2>
+
+            <button class="btn-refresh" onclick="reloadDashboard()">🔄 Actualiser Dashboard</button>
+
+            <!-- ➤ INSÈRE ICI L’URL DE TON DASHBOARD POWER BI -->
+            <iframe id="powerbiFrame"
+                src="https://app.powerbi.com/reportEmbed?reportId=77cd9238-fe37-4f53-a343-bdc90e0e413b&autoAuth=true&ctid=604f1a96-cbe8-43f8-abbf-f8eaf5d85730"
+                allowfullscreen="true">
+            </iframe>
+
+        </div>
+
+        <div class="card" id="about" style="margin-top:40px;">
+            <h2>ℹ️ À propos</h2>
+            <p>
+                Ce site a été créé pour visualiser des tableaux de bord interactifs dédiés à la Coupe du Monde 2022,
+                permettant d’explorer les statistiques, performances des équipes et analyses avancées de manière simple, professionnelle et entièrement responsive.
+            </p>
+        </div>
+
+        <div class="card" id="contact" style="margin-top:40px;">
+            <h2>📬 Contact</h2>
+            <p>
+                Vous pouvez nous contacter pour toute demande professionnelle :
+            </p>
+            <p><strong>Email :</strong> yosserbenmahmoud45@gmail.com</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 - Dashboard Analytics | Powered by Power BI
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function reloadDashboard() {
+            const frame = document.getElementById("powerbiFrame");
+            frame.src = frame.src; // simple reload
+        }
+    </script>
+
+</body>
+</html>
